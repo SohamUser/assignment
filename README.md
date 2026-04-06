@@ -43,7 +43,7 @@ Create a `.env` file with:
 ```env
 PORT=5000
 NODE_ENV=development
-MONGODB_URI=mongodb://127.0.0.1:27017/zorvyn-assignment
+MONGODB_URI=mongodb://127.0.0.1:27017/db-name
 JWT_SECRET=your-jwt-secret
 ADMIN_NAME=Admin User
 ADMIN_EMAIL=admin@example.com
